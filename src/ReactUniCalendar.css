@@ -1,0 +1,112 @@
+.react-uni-calendar-years {
+    overflow-y: auto;
+    height: 12rem;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    overflow-x: hidden;
+}
+
+.react-uni-calendar {
+    color: #fff;
+    width: 300px;
+    background-color: #1a191f;
+    padding: 10px;
+    border-radius: 10px;
+    height: 17rem;
+}
+
+.react-uni-calendar button:focus {
+    outline: none;
+}
+
+.react-uni-calendar button {
+    color: #fff;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    padding: .5rem;
+}
+
+.react-uni-calendar .text-center {
+    text-align: center;
+}
+
+.react-uni-calendar-days div {
+    background-color: #1a191f;
+    text-align: center;
+}
+
+.react-uni-calendar-days {
+    display: grid;
+    column-gap: .2rem;
+    grid-template-columns: auto auto auto auto auto auto auto;
+}
+
+.react-uni-calendar-nav {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: .5rem;
+}
+
+.active.react-uni-calendar-item {
+    background-color: #0d6efd;
+}
+
+.active-selected.react-uni-calendar-item {
+    background-color: #5d92e2;
+}
+
+.react-uni-calendar-item {
+    padding: 5px;
+}
+
+.react-uni-calendar-months {
+    overflow-y: auto;
+    height: 12rem;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    overflow-x: hidden;
+    justify-content: center;
+}
+
+.react-uni-calendar-months button {
+    padding: .5rem;
+}
+
+.scrollable {
+    scrollbar-width: thin;
+    scrollbar-color: #888 transparent;
+}
+
+.scrollable::-webkit-scrollbar {
+    width: 8px;
+}
+
+.scrollable::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.scrollable::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 4px;
+}
+
+.scrollable::-webkit-scrollbar-thumb:hover {
+    background-color: #555;
+}
+
+.react-uni-calendar.fa {
+    direction: rtl;
+}
+
+.react-uni-calendar.en {
+    direction: ltr;
+}
+
+.react-uni-calendar.en .react-uni-calendar-days {
+    direction: rtl;
+}
+
+.react-uni-calendar.en .react-uni-calendar-months {
+    direction: ltr;
+}
